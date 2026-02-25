@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C4 Esports</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>C4 ESPORTS</h1>
+    <p class="tagline">Competitive Fortnite Organization</p>
+</header>
+
+<nav>
+    <a href="#comp">Competitive</a>
+    <a href="#creative">Creative</a>
+    <a href="#achievements">Achievements</a>
+</nav>
+
+<section class="hero">
+    <h2>Fortnite Competitive</h2>
+    <p>Total Team Earnings: $0</p>
+</section>
+
+<!-- ===============================
+        COMP ROSTER
+================================== -->
+
+<section id="comp">
+<h2>Competitive Division</h2>
+
+<div class="cards">
+
+<div class="card">
+    <h3>Amxkhan</h3>
+    <p>Main Comp Roster</p>
+</div>
+
+<div class="card">
+    <h3>Hman</h3>
+    <p>Comp Player</p>
+</div>
+
+<div class="card">
+    <h3>Vixibot</h3>
+    <p>Comp Academy</p>
+</div>
+
+<div class="card">
+    <h3>Bibloedob</h3>
+    <p>Comp Academy</p>
+</div>
+
+<div class="card">
+    <h3>Ryder</h3>
+    <p>Comp Academy</p>
+</div>
+
+</div>
+</section>
+
+<!-- ===============================
+        CREATIVE DIVISION
+================================== -->
+
+<section id="creative">
+<h2>Creative Division</h2>
+
+<div class="cards">
+
+<div class="card">
+    <h3>Orlegit</h3>
+    <p>Creative Lead</p>
+</div>
+
+<div class="card">
+    <h3>ETAjoshua</h3>
+    <p>Creative Academy</p>
+</div>
+
+<div class="card">
+    <h3>Sleepy 16</h3>
+    <p>Creative Academy</p>
+</div>
+
+</div>
+</section>
+
+<!-- ===============================
+        ACHIEVEMENTS
+================================== -->
+
+<section id="achievements">
+<h2>Achievements</h2>
+<ul>
+    <li>0 Achievements</li>
+</ul>
+</section>
+
+<footer>
+<p>© 2026 C4 Esports</p>
+</footer>
+
+</body>
+</html>
